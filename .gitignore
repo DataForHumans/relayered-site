@@ -1,0 +1,9 @@
+# Source files: full-size originals and the design mockup
+assets-in/
+
+# Netlify CLI
+.netlify/
+
+# Tools and OS files
+node_modules/
+.DS_Store
