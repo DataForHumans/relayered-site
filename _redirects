@@ -2,4 +2,10 @@ https://relayereddesign.com/*      https://relayered.design/:splat  301!
 https://www.relayereddesign.com/*  https://relayered.design/:splat  301!
 http://relayereddesign.com/*       https://relayered.design/:splat  301!
 http://www.relayereddesign.com/*   https://relayered.design/:splat  301!
+/README.md     /not-found  404!
+/AGENTS.md     /not-found  404!
+/CLAUDE.md     /not-found  404!
+/readme.md     /not-found  404!
+/agents.md     /not-found  404!
+/claude.md     /not-found  404!
 /tactile-maps  /#tactile-maps  301
